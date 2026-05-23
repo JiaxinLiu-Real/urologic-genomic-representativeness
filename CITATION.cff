@@ -14,7 +14,6 @@ authors:
   - family-names: Zhou
     given-names: Hong-Lan
 date-released: "2026-05-22"
-repository-code: "https://github.com/[USERNAME]/urologic-genomic-representativeness"
+repository-code: "https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness"
 license: MIT
 version: "1.0.0"
-

@@ -23,16 +23,16 @@ It intentionally excludes raw SEER files, restricted-access or case-level data, 
    git add .
    git commit -m "Initial public release for manuscript submission"
    git branch -M main
-   git remote add origin https://github.com/<USERNAME>/urologic-genomic-representativeness.git
+   git remote add origin https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness.git
    git push -u origin main
    ```
 
-3. Replace `<USERNAME>` with your GitHub username.
+3. If needed, replace `JiaxinLiu-Real` with the active GitHub username for the account used to create the repository.
 
 4. After upload, open:
 
    ```text
-   https://github.com/<USERNAME>/urologic-genomic-representativeness
+   https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness
    ```
 
    Confirm that `README.md`, `docs/DATA_AVAILABILITY.md`, `docs/REPRODUCIBILITY.md`, `scripts/`, `config/`, and `results/` are visible.
@@ -64,7 +64,7 @@ After the repository URL is available, update the following placeholders:
 1. In `README.md`, replace:
 
    ```text
-   https://github.com/[USERNAME]/urologic-genomic-representativeness
+   https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness
    ```
 
    with the final GitHub URL.
@@ -74,7 +74,7 @@ After the repository URL is available, update the following placeholders:
 3. In the manuscript Data and Code Availability statement, use:
 
    ```text
-   Analysis scripts, configuration files, and derived nonrestricted summary outputs generated for this study are available at https://github.com/<USERNAME>/urologic-genomic-representativeness. Raw SEER data are available from the National Cancer Institute SEER Program after execution of the SEER Research Data Agreement and are not redistributed. TCGA data are available through the Genomic Data Commons. MSK-IMPACT public cohort data are available through cBioPortal. Users must comply with the applicable database terms of use.
+   Analysis scripts, configuration files, and derived nonrestricted summary outputs generated for this study are available at https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness. Raw SEER data are available from the National Cancer Institute SEER Program after execution of the SEER Research Data Agreement and are not redistributed. TCGA data are available through the Genomic Data Commons. MSK-IMPACT public cohort data are available through cBioPortal. Users must comply with the applicable database terms of use.
    ```
 
 ## Optional: Create a Zenodo DOI

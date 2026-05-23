@@ -41,7 +41,7 @@ These exclusions prevent redistribution of restricted or case-level/sample-level
 Suggested wording after the GitHub repository is public:
 
 ```text
-SEER case-level data are available from the National Cancer Institute SEER Program under the applicable SEER data-use agreement and cannot be redistributed by the authors. TCGA data are available through the National Cancer Institute Genomic Data Commons and cBioPortal. Public MSK genomic and clinical data used in this study are available through cBioPortal and the MSK-IMPACT 50K Zenodo record cited in the reference list. Analysis scripts and derived, nonrestricted summary tables generated for this study are available at https://github.com/[USERNAME]/urologic-genomic-representativeness.
+SEER case-level data are available from the National Cancer Institute SEER Program under the applicable SEER data-use agreement and cannot be redistributed by the authors. TCGA data are available through the National Cancer Institute Genomic Data Commons and cBioPortal. Public MSK genomic and clinical data used in this study are available through cBioPortal and the MSK-IMPACT 50K Zenodo record cited in the reference list. Analysis scripts and derived, nonrestricted summary tables generated for this study are available at https://github.com/JiaxinLiu-Real/urologic-genomic-representativeness.
 ```
 
 If a Zenodo DOI is created for the GitHub release, add:
@@ -49,4 +49,3 @@ If a Zenodo DOI is created for the GitHub release, add:
 ```text
 The archived release is available at https://doi.org/[ZENODO DOI].
 ```
-
