@@ -1,0 +1,11 @@
+canonical_column,required,accepted_aliases,notes
+patient_id,false,"Patient ID|case_id",Only needed if exporting case-level data.
+cancer_group,true,"cancer_group|Site recode ICD-O-3/WHO 2008|Site recode ICD-O-3 2023",Map prostate bladder kidney using the analysis dictionary.
+year_of_diagnosis,true,"Year of diagnosis|year_dx|diagnosis_year",Prefer 2015 onward for the main analysis.
+age_at_diagnosis,true,"Age recode with <1 year olds|Age at diagnosis|age",Will be collapsed to <50 50-64 65-74 >=75.
+sex,true,"Sex|sex",Relevant for bladder and kidney; prostate should be male by definition.
+race_ethnicity,true,"Race and origin recode (NHW, NHB, NHAIAN, NHAPI, Hispanic)|race_ethnicity|Race recode|Origin recode NHIA",Primary representation variable.
+summary_stage,true,"SEER Summary Stage 2000 (1998+)|SEER Summary Stage 2018|Combined Summary Stage|stage",Use localized/regional/distant/unstaged when possible.
+histology,false,"ICD-O-3 Hist/behav|Histologic Type ICD-O-3|histology",Needed for histology-specific sensitivity analyses.
+survival_months,false,"Survival months|survival_months",Optional.
+vital_status,false,"Vital status recode|vital_status",Optional.

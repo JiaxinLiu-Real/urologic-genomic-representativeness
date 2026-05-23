@@ -1,0 +1,9 @@
+study_id,include_by_default,role,study_name,notes
+msk_impact_50k_2026,true,primary_replacement,MSK-IMPACT 50K Clinical Sequencing Cohort,Best public replacement for GENIE-style real-world clinical sequencing; has age sex ancestry cancer type and sample coverage.
+msk_met_2021,true,sensitivity_metastatic,MSK MetTropism,Large metastatic clinical sequencing cohort; has race sex age and cancer type variables.
+prad_msk_stopsack_2021,true,disease_specific_prostate,Race Differences in Prostate Cancer MSK 2021,Disease-specific prostate cohort with race variable.
+prad_mskcc_2017,true,disease_specific_prostate,Prostate Cancer MSK JCO Precision Oncology 2017,Disease-specific prostate clinical sequencing cohort.
+prad_p1000,true,disease_specific_prostate,Prostate Adenocarcinoma MSK/DFCI Nature Genetics 2018,Disease-specific prostate sequencing cohort.
+bladder_msk_2023,true,disease_specific_bladder,Bladder Cancer MSK Clinical Cancer Research 2023,Disease-specific bladder cohort with race variable.
+blca_msk_2025,true,disease_specific_bladder,Bladder Cancer MSK 2025,Disease-specific bladder cohort with race and ethnicity variables.
+blca_nmibc_2017,true,disease_specific_bladder,Nonmuscle Invasive Bladder Cancer MSK 2017,Disease-specific NMIBC sequencing cohort.

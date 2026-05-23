@@ -1,0 +1,121 @@
+analysis_cohort,cancer_group,variable,n_missing_or_unknown,denominator,missing_or_unknown_proportion
+MSK public all,bladder,age_group,693,3959,0.17504420308158625
+MSK public all,bladder,sex,20,3959,0.005051780752715332
+MSK public all,bladder,race_standard,2321,3959,0.5862591563526143
+MSK public all,bladder,ethnicity_standard,3761,3959,0.9499873705481182
+MSK public all,bladder,race_ethnicity_standard,2307,3959,0.5827229098257135
+MSK public all,bladder,stage_group,3959,3959,1.0
+MSK public all,bladder,sample_type_group,508,3959,0.12831523111896945
+MSK public all,bladder,ancestry_label,1897,3959,0.47916140439504923
+MSK public all,kidney,age_group,48,1479,0.032454361054766734
+MSK public all,kidney,sex,9,1479,0.006085192697768763
+MSK public all,kidney,race_standard,1129,1479,0.7633536173089925
+MSK public all,kidney,ethnicity_standard,1479,1479,1.0
+MSK public all,kidney,race_ethnicity_standard,1129,1479,0.7633536173089925
+MSK public all,kidney,stage_group,1479,1479,1.0
+MSK public all,kidney,sample_type_group,0,1479,0.0
+MSK public all,kidney,ancestry_label,412,1479,0.27856659905341447
+MSK public all,prostate,age_group,254,8601,0.029531449831414952
+MSK public all,prostate,sex,2096,8601,0.24369259388443204
+MSK public all,prostate,race_standard,4540,8601,0.527845599348913
+MSK public all,prostate,ethnicity_standard,8601,8601,1.0
+MSK public all,prostate,race_ethnicity_standard,4540,8601,0.527845599348913
+MSK public all,prostate,stage_group,8601,8601,1.0
+MSK public all,prostate,sample_type_group,18,8601,0.0020927799093128706
+MSK public all,prostate,ancestry_label,5716,8601,0.6645738867573538
+MSK-IMPACT 50K,bladder,age_group,71,2080,0.03413461538461538
+MSK-IMPACT 50K,bladder,sex,10,2080,0.004807692307692308
+MSK-IMPACT 50K,bladder,race_standard,2080,2080,1.0
+MSK-IMPACT 50K,bladder,ethnicity_standard,2080,2080,1.0
+MSK-IMPACT 50K,bladder,race_ethnicity_standard,2080,2080,1.0
+MSK-IMPACT 50K,bladder,stage_group,2080,2080,1.0
+MSK-IMPACT 50K,bladder,sample_type_group,3,2080,0.0014423076923076924
+MSK-IMPACT 50K,bladder,ancestry_label,18,2080,0.008653846153846154
+MSK-IMPACT 50K,kidney,age_group,47,1074,0.043761638733705775
+MSK-IMPACT 50K,kidney,sex,9,1074,0.008379888268156424
+MSK-IMPACT 50K,kidney,race_standard,1074,1074,1.0
+MSK-IMPACT 50K,kidney,ethnicity_standard,1074,1074,1.0
+MSK-IMPACT 50K,kidney,race_ethnicity_standard,1074,1074,1.0
+MSK-IMPACT 50K,kidney,stage_group,1074,1074,1.0
+MSK-IMPACT 50K,kidney,sample_type_group,0,1074,0.0
+MSK-IMPACT 50K,kidney,ancestry_label,7,1074,0.006517690875232775
+MSK-IMPACT 50K,prostate,age_group,62,2895,0.02141623488773748
+MSK-IMPACT 50K,prostate,sex,27,2895,0.00932642487046632
+MSK-IMPACT 50K,prostate,race_standard,2895,2895,1.0
+MSK-IMPACT 50K,prostate,ethnicity_standard,2895,2895,1.0
+MSK-IMPACT 50K,prostate,race_ethnicity_standard,2895,2895,1.0
+MSK-IMPACT 50K,prostate,stage_group,2895,2895,1.0
+MSK-IMPACT 50K,prostate,sample_type_group,1,2895,0.0003454231433506045
+MSK-IMPACT 50K,prostate,ancestry_label,10,2895,0.0034542314335060447
+MSK-MetTropism,bladder,age_group,21,1173,0.017902813299232736
+MSK-MetTropism,bladder,sex,1,1173,0.0008525149190110827
+MSK-MetTropism,bladder,race_standard,91,1173,0.07757885763000852
+MSK-MetTropism,bladder,ethnicity_standard,1173,1173,1.0
+MSK-MetTropism,bladder,race_ethnicity_standard,91,1173,0.07757885763000852
+MSK-MetTropism,bladder,stage_group,1173,1173,1.0
+MSK-MetTropism,bladder,sample_type_group,0,1173,0.0
+MSK-MetTropism,bladder,ancestry_label,1173,1173,1.0
+MSK-MetTropism,kidney,age_group,1,405,0.0024691358024691358
+MSK-MetTropism,kidney,sex,0,405,0.0
+MSK-MetTropism,kidney,race_standard,55,405,0.13580246913580246
+MSK-MetTropism,kidney,ethnicity_standard,405,405,1.0
+MSK-MetTropism,kidney,race_ethnicity_standard,55,405,0.13580246913580246
+MSK-MetTropism,kidney,stage_group,405,405,1.0
+MSK-MetTropism,kidney,sample_type_group,0,405,0.0
+MSK-MetTropism,kidney,ancestry_label,405,405,1.0
+MSK-MetTropism,prostate,age_group,21,2173,0.009664058904739991
+MSK-MetTropism,prostate,sex,0,2173,0.0
+MSK-MetTropism,prostate,race_standard,181,2173,0.08329498389323516
+MSK-MetTropism,prostate,ethnicity_standard,2173,2173,1.0
+MSK-MetTropism,prostate,race_ethnicity_standard,181,2173,0.08329498389323516
+MSK-MetTropism,prostate,stage_group,2173,2173,1.0
+MSK-MetTropism,prostate,sample_type_group,0,2173,0.0
+MSK-MetTropism,prostate,ancestry_label,2173,2173,1.0
+SEER,bladder,age_group,0,286897,0.0
+SEER,bladder,sex,0,286897,0.0
+SEER,bladder,race_standard,3781,286897,0.013178945754051105
+SEER,bladder,ethnicity_standard,0,286897,0.0
+SEER,bladder,race_ethnicity_standard,2925,286897,0.01019529656984911
+SEER,bladder,stage_group,12624,286897,0.044001854324025695
+SEER,bladder,sample_type_group,286897,286897,1.0
+SEER,bladder,ancestry_label,286897,286897,1.0
+SEER,kidney,age_group,0,277131,0.0
+SEER,kidney,sex,0,277131,0.0
+SEER,kidney,race_standard,3341,277131,0.012055670423012943
+SEER,kidney,ethnicity_standard,0,277131,0.0
+SEER,kidney,race_ethnicity_standard,1497,277131,0.005401777498728038
+SEER,kidney,stage_group,12336,277131,0.04451324463881702
+SEER,kidney,sample_type_group,277131,277131,1.0
+SEER,kidney,ancestry_label,277131,277131,1.0
+SEER,prostate,age_group,0,927730,0.0
+SEER,prostate,sex,0,927730,0.0
+SEER,prostate,race_standard,29583,927730,0.031887510374785766
+SEER,prostate,ethnicity_standard,0,927730,0.0
+SEER,prostate,race_ethnicity_standard,21372,927730,0.023036874952841884
+SEER,prostate,stage_group,81437,927730,0.08778092764058508
+SEER,prostate,sample_type_group,927730,927730,1.0
+SEER,prostate,ancestry_label,927730,927730,1.0
+TCGA,bladder,age_group,0,411,0.0
+TCGA,bladder,sex,0,411,0.0
+TCGA,bladder,race_standard,18,411,0.043795620437956206
+TCGA,bladder,ethnicity_standard,32,411,0.07785888077858881
+TCGA,bladder,race_ethnicity_standard,34,411,0.0827250608272506
+TCGA,bladder,stage_group,0,411,0.0
+TCGA,bladder,sample_type_group,3,411,0.0072992700729927005
+TCGA,bladder,ancestry_label,53,411,0.12895377128953772
+TCGA,kidney,age_group,7,860,0.00813953488372093
+TCGA,kidney,sex,0,860,0.0
+TCGA,kidney,race_standard,24,860,0.027906976744186046
+TCGA,kidney,ethnicity_standard,210,860,0.2441860465116279
+TCGA,kidney,race_ethnicity_standard,210,860,0.2441860465116279
+TCGA,kidney,stage_group,7,860,0.00813953488372093
+TCGA,kidney,sample_type_group,2,860,0.002325581395348837
+TCGA,kidney,ancestry_label,37,860,0.04302325581395349
+TCGA,prostate,age_group,1,494,0.0020242914979757085
+TCGA,prostate,sex,0,494,0.0
+TCGA,prostate,race_standard,338,494,0.6842105263157895
+TCGA,prostate,ethnicity_standard,342,494,0.6923076923076923
+TCGA,prostate,race_ethnicity_standard,342,494,0.6923076923076923
+TCGA,prostate,stage_group,494,494,1.0
+TCGA,prostate,sample_type_group,0,494,0.0
+TCGA,prostate,ancestry_label,15,494,0.030364372469635626

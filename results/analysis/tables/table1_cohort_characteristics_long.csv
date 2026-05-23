@@ -1,0 +1,196 @@
+analysis_cohort,cancer_group,variable,category,n,denominator,percent
+MSK-IMPACT 50K,all,cancer_group,bladder,2080,6049,34.38584890064473
+MSK-IMPACT 50K,all,cancer_group,kidney,1074,6049,17.755000826582908
+MSK-IMPACT 50K,all,cancer_group,prostate,2895,6049,47.85915027277236
+SEER,all,cancer_group,bladder,286897,1491758,19.232140870033877
+SEER,all,cancer_group,kidney,277131,1491758,18.577477043863684
+SEER,all,cancer_group,prostate,927730,1491758,62.19038208610244
+TCGA,all,cancer_group,bladder,411,1765,23.286118980169974
+TCGA,all,cancer_group,kidney,860,1765,48.725212464589234
+TCGA,all,cancer_group,prostate,494,1765,27.988668555240793
+MSK-IMPACT 50K,bladder,age_group,<50,252,2080,12.115384615384615
+MSK-IMPACT 50K,bladder,age_group,50-64,757,2080,36.39423076923077
+MSK-IMPACT 50K,bladder,age_group,65-74,674,2080,32.40384615384615
+MSK-IMPACT 50K,bladder,age_group,75+,326,2080,15.673076923076923
+MSK-IMPACT 50K,bladder,age_group,Unknown,71,2080,3.4134615384615383
+MSK-IMPACT 50K,kidney,age_group,<50,326,1074,30.353817504655495
+MSK-IMPACT 50K,kidney,age_group,50-64,474,1074,44.134078212290504
+MSK-IMPACT 50K,kidney,age_group,65-74,183,1074,17.039106145251395
+MSK-IMPACT 50K,kidney,age_group,75+,44,1074,4.0968342644320295
+MSK-IMPACT 50K,kidney,age_group,Unknown,47,1074,4.376163873370578
+MSK-IMPACT 50K,prostate,age_group,<50,235,2895,8.117443868739207
+MSK-IMPACT 50K,prostate,age_group,50-64,1430,2895,49.395509499136445
+MSK-IMPACT 50K,prostate,age_group,65-74,931,2895,32.158894645941274
+MSK-IMPACT 50K,prostate,age_group,75+,237,2895,8.186528497409325
+MSK-IMPACT 50K,prostate,age_group,Unknown,62,2895,2.141623488773748
+SEER,bladder,age_group,<50,9277,286897,3.2335646590936817
+SEER,bladder,age_group,50-64,58899,286897,20.529667441625392
+SEER,bladder,age_group,65-74,92521,286897,32.24885586116272
+SEER,bladder,age_group,75+,126200,286897,43.98791203811821
+SEER,bladder,age_group,Unknown,0,286897,0.0
+SEER,kidney,age_group,<50,39636,277131,14.302261385409787
+SEER,kidney,age_group,50-64,94960,277131,34.2653835189856
+SEER,kidney,age_group,65-74,82050,277131,29.60693679162562
+SEER,kidney,age_group,75+,60485,277131,21.825418303978985
+SEER,kidney,age_group,Unknown,0,277131,0.0
+SEER,prostate,age_group,<50,15326,927730,1.651989264117793
+SEER,prostate,age_group,50-64,322748,927730,34.78900111023682
+SEER,prostate,age_group,65-74,393239,927730,42.38722473133347
+SEER,prostate,age_group,75+,196417,927730,21.171784894311923
+SEER,prostate,age_group,Unknown,0,927730,0.0
+TCGA,bladder,age_group,<50,22,411,5.35279805352798
+TCGA,bladder,age_group,50-64,128,411,31.143552311435524
+TCGA,bladder,age_group,65-74,128,411,31.143552311435524
+TCGA,bladder,age_group,75+,133,411,32.360097323600975
+TCGA,bladder,age_group,Unknown,0,411,0.0
+TCGA,kidney,age_group,<50,179,860,20.813953488372093
+TCGA,kidney,age_group,50-64,366,860,42.55813953488372
+TCGA,kidney,age_group,65-74,193,860,22.441860465116278
+TCGA,kidney,age_group,75+,115,860,13.372093023255813
+TCGA,kidney,age_group,Unknown,7,860,0.813953488372093
+TCGA,prostate,age_group,<50,27,494,5.465587044534413
+TCGA,prostate,age_group,50-64,300,494,60.72874493927125
+TCGA,prostate,age_group,65-74,159,494,32.18623481781376
+TCGA,prostate,age_group,75+,7,494,1.417004048582996
+TCGA,prostate,age_group,Unknown,1,494,0.20242914979757085
+MSK-IMPACT 50K,bladder,sex,Male,1518,2080,72.98076923076923
+MSK-IMPACT 50K,bladder,sex,Female,552,2080,26.53846153846154
+MSK-IMPACT 50K,bladder,sex,Unknown,10,2080,0.4807692307692308
+MSK-IMPACT 50K,kidney,sex,Male,741,1074,68.99441340782123
+MSK-IMPACT 50K,kidney,sex,Female,324,1074,30.16759776536313
+MSK-IMPACT 50K,kidney,sex,Unknown,9,1074,0.8379888268156425
+MSK-IMPACT 50K,prostate,sex,Male,2867,2895,99.03281519861831
+MSK-IMPACT 50K,prostate,sex,Female,1,2895,0.03454231433506045
+MSK-IMPACT 50K,prostate,sex,Unknown,27,2895,0.932642487046632
+SEER,bladder,sex,Male,219462,286897,76.49504874571711
+SEER,bladder,sex,Female,67435,286897,23.504951254282897
+SEER,bladder,sex,Unknown,0,286897,0.0
+SEER,kidney,sex,Male,177149,277131,63.922477095669564
+SEER,kidney,sex,Female,99982,277131,36.07752290433044
+SEER,kidney,sex,Unknown,0,277131,0.0
+SEER,prostate,sex,Male,927730,927730,100.0
+SEER,prostate,sex,Unknown,0,927730,0.0
+TCGA,bladder,sex,Male,303,411,73.72262773722628
+TCGA,bladder,sex,Female,108,411,26.277372262773724
+TCGA,bladder,sex,Unknown,0,411,0.0
+TCGA,kidney,sex,Male,575,860,66.86046511627907
+TCGA,kidney,sex,Female,285,860,33.13953488372093
+TCGA,kidney,sex,Unknown,0,860,0.0
+TCGA,prostate,sex,Male,494,494,100.0
+TCGA,prostate,sex,Unknown,0,494,0.0
+MSK-IMPACT 50K,bladder,race_standard,Unknown,2080,2080,100.0
+MSK-IMPACT 50K,kidney,race_standard,Unknown,1074,1074,100.0
+MSK-IMPACT 50K,prostate,race_standard,Unknown,2895,2895,100.0
+SEER,bladder,race_standard,White,251152,286897,87.54082475592286
+SEER,bladder,race_standard,Black,18811,286897,6.556708505142961
+SEER,bladder,race_standard,Asian or Pacific Islander,12039,286897,4.196279501005588
+SEER,bladder,race_standard,American Indian/Alaska Native,1114,286897,0.38829266252348404
+SEER,bladder,race_standard,Unknown,3781,286897,1.3178945754051106
+SEER,kidney,race_standard,White,224933,277131,81.16486426996619
+SEER,kidney,race_standard,Black,33488,277131,12.083815957074453
+SEER,kidney,race_standard,Asian or Pacific Islander,12959,277131,4.676127896193497
+SEER,kidney,race_standard,American Indian/Alaska Native,2410,277131,0.8696248344645673
+SEER,kidney,race_standard,Unknown,3341,277131,1.2055670423012943
+SEER,prostate,race_standard,White,695177,927730,74.93311631616957
+SEER,prostate,race_standard,Black,156389,927730,16.85716749485303
+SEER,prostate,race_standard,Asian or Pacific Islander,42720,927730,4.604788031000399
+SEER,prostate,race_standard,American Indian/Alaska Native,3861,927730,0.4161771204984209
+SEER,prostate,race_standard,Unknown,29583,927730,3.1887510374785766
+TCGA,bladder,race_standard,White,327,411,79.56204379562044
+TCGA,bladder,race_standard,Black,23,411,5.59610705596107
+TCGA,bladder,race_standard,Asian or Pacific Islander,43,411,10.46228710462287
+TCGA,bladder,race_standard,Unknown,18,411,4.37956204379562
+TCGA,kidney,race_standard,White,698,860,81.16279069767441
+TCGA,kidney,race_standard,Black,120,860,13.953488372093023
+TCGA,kidney,race_standard,Asian or Pacific Islander,16,860,1.8604651162790697
+TCGA,kidney,race_standard,American Indian/Alaska Native,2,860,0.23255813953488372
+TCGA,kidney,race_standard,Unknown,24,860,2.7906976744186047
+TCGA,prostate,race_standard,White,147,494,29.75708502024291
+TCGA,prostate,race_standard,Black,7,494,1.417004048582996
+TCGA,prostate,race_standard,Asian or Pacific Islander,2,494,0.4048582995951417
+TCGA,prostate,race_standard,Unknown,338,494,68.42105263157895
+MSK-IMPACT 50K,bladder,ethnicity_standard,Unknown,2080,2080,100.0
+MSK-IMPACT 50K,kidney,ethnicity_standard,Unknown,1074,1074,100.0
+MSK-IMPACT 50K,prostate,ethnicity_standard,Unknown,2895,2895,100.0
+SEER,bladder,ethnicity_standard,Hispanic,23739,286897,8.274398128945231
+SEER,bladder,ethnicity_standard,Not Hispanic,263158,286897,91.72560187105478
+SEER,bladder,ethnicity_standard,Unknown,0,286897,0.0
+SEER,kidney,ethnicity_standard,Hispanic,53531,277131,19.31613569034139
+SEER,kidney,ethnicity_standard,Not Hispanic,223600,277131,80.6838643096586
+SEER,kidney,ethnicity_standard,Unknown,0,277131,0.0
+SEER,prostate,ethnicity_standard,Hispanic,107860,927730,11.626227458420015
+SEER,prostate,ethnicity_standard,Not Hispanic,819870,927730,88.37377254157998
+SEER,prostate,ethnicity_standard,Unknown,0,927730,0.0
+TCGA,bladder,ethnicity_standard,Hispanic,9,411,2.18978102189781
+TCGA,bladder,ethnicity_standard,Not Hispanic,370,411,90.02433090024331
+TCGA,bladder,ethnicity_standard,Unknown,32,411,7.785888077858881
+TCGA,kidney,ethnicity_standard,Hispanic,41,860,4.767441860465117
+TCGA,kidney,ethnicity_standard,Not Hispanic,609,860,70.81395348837209
+TCGA,kidney,ethnicity_standard,Unknown,210,860,24.418604651162788
+TCGA,prostate,ethnicity_standard,Not Hispanic,152,494,30.76923076923077
+TCGA,prostate,ethnicity_standard,Unknown,342,494,69.23076923076923
+MSK-IMPACT 50K,bladder,stage_group,Unknown,0,2080,0.0
+MSK-IMPACT 50K,bladder,stage_group,Not available,2080,2080,100.0
+MSK-IMPACT 50K,kidney,stage_group,Unknown,0,1074,0.0
+MSK-IMPACT 50K,kidney,stage_group,Not available,1074,1074,100.0
+MSK-IMPACT 50K,prostate,stage_group,Unknown,0,2895,0.0
+MSK-IMPACT 50K,prostate,stage_group,Not available,2895,2895,100.0
+SEER,bladder,stage_group,In situ,136997,286897,47.751283561696354
+SEER,bladder,stage_group,Localized,101960,286897,35.53888677818172
+SEER,bladder,stage_group,Regional,19368,286897,6.750854836404703
+SEER,bladder,stage_group,Distant,15948,286897,5.558789391314653
+SEER,bladder,stage_group,Unknown,12624,286897,4.400185432402569
+SEER,bladder,stage_group,Not available,0,286897,0.0
+SEER,kidney,stage_group,In situ,14,277131,0.005051762523860557
+SEER,kidney,stage_group,Localized,182878,277131,65.98973048846936
+SEER,kidney,stage_group,Regional,44642,277131,16.108627327870213
+SEER,kidney,stage_group,Distant,37261,277131,13.445265957254874
+SEER,kidney,stage_group,Unknown,12336,277131,4.451324463881702
+SEER,kidney,stage_group,Not available,0,277131,0.0
+SEER,prostate,stage_group,In situ,7,927730,0.000754529873993511
+SEER,prostate,stage_group,Localized,642920,927730,69.30033522684401
+SEER,prostate,stage_group,Regional,123508,927730,13.312925096741509
+SEER,prostate,stage_group,Distant,79858,927730,8.607892382481973
+SEER,prostate,stage_group,Unknown,81437,927730,8.778092764058508
+SEER,prostate,stage_group,Not available,0,927730,0.0
+TCGA,bladder,stage_group,Localized,2,411,0.48661800486618007
+TCGA,bladder,stage_group,Regional,269,411,65.45012165450122
+TCGA,bladder,stage_group,Distant,136,411,33.09002433090024
+TCGA,bladder,stage_group,Unknown,0,411,0.0
+TCGA,bladder,stage_group,Not available,0,411,0.0
+TCGA,kidney,stage_group,Localized,437,860,50.813953488372086
+TCGA,kidney,stage_group,Regional,289,860,33.6046511627907
+TCGA,kidney,stage_group,Distant,104,860,12.093023255813954
+TCGA,kidney,stage_group,Unknown,7,860,0.813953488372093
+TCGA,kidney,stage_group,Not available,0,860,0.0
+TCGA,prostate,stage_group,Unknown,494,494,100.0
+TCGA,prostate,stage_group,Not available,0,494,0.0
+MSK-IMPACT 50K,bladder,sample_type_group,Primary,1706,2080,82.01923076923077
+MSK-IMPACT 50K,bladder,sample_type_group,Metastatic,368,2080,17.692307692307693
+MSK-IMPACT 50K,bladder,sample_type_group,Recurrent,3,2080,0.14423076923076925
+MSK-IMPACT 50K,bladder,sample_type_group,Unknown,3,2080,0.14423076923076925
+MSK-IMPACT 50K,bladder,sample_type_group,Not available,0,2080,0.0
+MSK-IMPACT 50K,kidney,sample_type_group,Primary,735,1074,68.43575418994413
+MSK-IMPACT 50K,kidney,sample_type_group,Metastatic,339,1074,31.564245810055862
+MSK-IMPACT 50K,kidney,sample_type_group,Unknown,0,1074,0.0
+MSK-IMPACT 50K,kidney,sample_type_group,Not available,0,1074,0.0
+MSK-IMPACT 50K,prostate,sample_type_group,Primary,1879,2895,64.90500863557858
+MSK-IMPACT 50K,prostate,sample_type_group,Metastatic,1013,2895,34.99136442141623
+MSK-IMPACT 50K,prostate,sample_type_group,Recurrent,2,2895,0.0690846286701209
+MSK-IMPACT 50K,prostate,sample_type_group,Unknown,1,2895,0.03454231433506045
+MSK-IMPACT 50K,prostate,sample_type_group,Not available,0,2895,0.0
+SEER,bladder,sample_type_group,Unknown,0,286897,0.0
+SEER,bladder,sample_type_group,Not available,286897,286897,100.0
+SEER,kidney,sample_type_group,Unknown,0,277131,0.0
+SEER,kidney,sample_type_group,Not available,277131,277131,100.0
+SEER,prostate,sample_type_group,Unknown,0,927730,0.0
+SEER,prostate,sample_type_group,Not available,927730,927730,100.0
+TCGA,bladder,sample_type_group,Primary,408,411,99.27007299270073
+TCGA,bladder,sample_type_group,Unknown,3,411,0.7299270072992701
+TCGA,bladder,sample_type_group,Not available,0,411,0.0
+TCGA,kidney,sample_type_group,Primary,858,860,99.76744186046511
+TCGA,kidney,sample_type_group,Unknown,2,860,0.23255813953488372
+TCGA,kidney,sample_type_group,Not available,0,860,0.0
+TCGA,prostate,sample_type_group,Primary,494,494,100.0
+TCGA,prostate,sample_type_group,Unknown,0,494,0.0
+TCGA,prostate,sample_type_group,Not available,0,494,0.0

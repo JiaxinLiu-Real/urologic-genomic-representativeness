@@ -1,0 +1,27 @@
+# macOS and editor artifacts
+.DS_Store
+.Rhistory
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Restricted or case-level data: do not commit
+data/raw/
+data/manual/seer/*.txt
+data/manual/seer/*.dic
+data/manual/genie/
+data/processed/
+logs/
+
+# Journal submission artifacts
+manuscript/word_outputs/
+manuscript/submission_package/
+manuscript/My EndNote Library*
+*.enl
+*.Data/
+

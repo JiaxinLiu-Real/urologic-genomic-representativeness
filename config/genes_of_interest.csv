@@ -1,0 +1,35 @@
+cancer_group,gene_symbol,entrez_id,alteration_class,rationale
+prostate,BRCA1,672,HRR,PARP inhibitor and hereditary risk relevance.
+prostate,BRCA2,675,HRR,PARP inhibitor and hereditary risk relevance.
+prostate,ATM,472,HRR,Common DNA repair alteration in advanced prostate cancer.
+prostate,PALB2,79728,HRR,PARP inhibitor and hereditary risk relevance.
+prostate,CHEK2,11200,HRR,DNA repair alteration with prostate cancer relevance.
+prostate,RAD51B,5890,HRR,Homologous recombination repair pathway.
+prostate,RAD51C,5889,HRR,Homologous recombination repair pathway.
+prostate,RAD51D,5892,HRR,Homologous recombination repair pathway.
+prostate,CDK12,51755,CDK12,Potentially distinct clinical and immunogenomic subtype.
+prostate,MLH1,4292,MMR,Microsatellite instability pathway.
+prostate,MSH2,4436,MMR,Microsatellite instability pathway.
+prostate,MSH6,2956,MMR,Microsatellite instability pathway.
+prostate,PMS2,5395,MMR,Microsatellite instability pathway.
+bladder,FGFR2,2263,FGFR,Actionable FGFR pathway in urothelial carcinoma.
+bladder,FGFR3,2261,FGFR,Actionable FGFR pathway in urothelial carcinoma.
+bladder,ERBB2,2064,ERBB,Potentially actionable alteration.
+bladder,BRCA1,672,DDR,DNA damage repair alteration.
+bladder,BRCA2,675,DDR,DNA damage repair alteration.
+bladder,ATM,472,DDR,DNA damage repair alteration.
+bladder,ERCC2,2068,DDR,DNA damage repair alteration associated with platinum response literature.
+bladder,MLH1,4292,MMR,Microsatellite instability pathway.
+bladder,MSH2,4436,MMR,Microsatellite instability pathway.
+bladder,MSH6,2956,MMR,Microsatellite instability pathway.
+bladder,PMS2,5395,MMR,Microsatellite instability pathway.
+kidney,VHL,7428,RCC_CORE,Canonical clear cell RCC driver.
+kidney,PBRM1,55193,RCC_CORE,Canonical clear cell RCC driver.
+kidney,BAP1,8314,RCC_CORE,Canonical RCC driver with prognostic relevance.
+kidney,SETD2,29072,RCC_CORE,Canonical clear cell RCC driver.
+kidney,MET,4233,PAPILLARY_RCC,Actionable and papillary RCC-relevant alteration.
+kidney,FH,2271,HEREDITARY_RCC,Hereditary and aggressive RCC relevance.
+kidney,SDHA,6389,HEREDITARY_RCC,Hereditary RCC pathway.
+kidney,SDHB,6390,HEREDITARY_RCC,Hereditary RCC pathway.
+kidney,SDHC,6391,HEREDITARY_RCC,Hereditary RCC pathway.
+kidney,SDHD,6392,HEREDITARY_RCC,Hereditary RCC pathway.

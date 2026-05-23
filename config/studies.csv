@@ -1,0 +1,18 @@
+source,cancer_group,study_id,include_by_default,study_name,notes
+gdc,prostate,TCGA-PRAD,true,Prostate Adenocarcinoma,Authoritative TCGA clinical metadata from GDC.
+gdc,bladder,TCGA-BLCA,true,Bladder Urothelial Carcinoma,Authoritative TCGA clinical metadata from GDC.
+gdc,kidney,TCGA-KIRC,true,Kidney Renal Clear Cell Carcinoma,Authoritative TCGA clinical metadata from GDC.
+gdc,kidney,TCGA-KIRP,true,Kidney Renal Papillary Cell Carcinoma,Authoritative TCGA clinical metadata from GDC.
+gdc,kidney,TCGA-KICH,true,Kidney Chromophobe,Authoritative TCGA clinical metadata from GDC.
+cbioportal,prostate,prad_tcga_pan_can_atlas_2018,true,Prostate Adenocarcinoma TCGA PanCancer Atlas,Clinical and alteration data via public cBioPortal API.
+cbioportal,bladder,blca_tcga_pan_can_atlas_2018,true,Bladder Urothelial Carcinoma TCGA PanCancer Atlas,Clinical and alteration data via public cBioPortal API.
+cbioportal,kidney,kirc_tcga_pan_can_atlas_2018,true,Kidney Renal Clear Cell Carcinoma TCGA PanCancer Atlas,Clinical and alteration data via public cBioPortal API.
+cbioportal,kidney,kirp_tcga_pan_can_atlas_2018,true,Kidney Renal Papillary Cell Carcinoma TCGA PanCancer Atlas,Clinical and alteration data via public cBioPortal API.
+cbioportal,kidney,kich_tcga_pan_can_atlas_2018,true,Kidney Chromophobe TCGA PanCancer Atlas,Clinical and alteration data via public cBioPortal API.
+cbioportal,prostate,prad_msk_stopsack_2021,false,Race Differences in Prostate Cancer MSK 2021,Useful sensitivity cohort because race is central to the study question.
+cbioportal,prostate,prad_p1000,false,Prostate Adenocarcinoma MSK/DFCI 2018,Exploratory external public sequencing cohort.
+cbioportal,bladder,bladder_msk_2023,false,Bladder Cancer MSK 2023,Exploratory external public sequencing cohort.
+cbioportal,bladder,blca_nmibc_2017,false,Nonmuscle Invasive Bladder Cancer MSK 2017,Exploratory disease-specific cohort.
+cbioportal,kidney,rcc_cptac_gdc,false,Renal Cell Carcinoma CPTAC GDC 2025,Exploratory proteogenomic cohort if public fields are stable.
+manual_genie,pan_urologic,AACR_GENIE_PUBLIC,false,AACR Project GENIE Public Release,Requires Synapse or GENIE cBioPortal account and agreement to terms.
+manual_seer,pan_urologic,SEER_RESEARCH_PLUS,false,SEER Research Plus,Requires eRA Commons or HHS account and SEER*Stat export.
